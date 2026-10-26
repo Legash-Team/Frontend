@@ -23,12 +23,9 @@ yarn-error.log*
 pnpm-debug.log*
 
 # Environment Variables
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
-.env.*
 
 # Always keep example templates
 !.env.example
@@ -38,7 +35,6 @@ pnpm-debug.log*
 .DS_Store
 Thumbs.db
 .idea/
-.vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
 *.suo
@@ -47,4 +43,4 @@ Thumbs.db
 *.sln
 *.sw?
 .kilo/
-.vscode/
+config.bat
